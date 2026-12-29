@@ -56,7 +56,7 @@ st.markdown("""
 
 @st.cache_resource
 def load_model():
-    return YOLO("best(6).pt")
+    return YOLO("best (6).pt")
 
 model = load_model()
 
