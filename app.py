@@ -127,6 +127,7 @@ with col_alert:
             with open("evidence.jpg", "rb") as f:
                 st.download_button("📥 Download Evidence", f, file_name=f"threat_{weapon_name}.jpg", mime="image/jpeg", use_container_width=True)
             wa_msg = urllib.parse.quote(f"🚨 *AEGIS SECURITY ALERT* 🚨\nWeapon Detected: *{weapon_name}*\nConfidence: *{conf_val:.1f}%*\nTime: {time.strftime('%I:%M:%S %p')}")
-            st.markdown(f'<a href="https://wa.me{SAVED_WHATSAPP_NUMBER}?text={wa_msg}" target="_blank" class="wa-btn">📲 SEND WHATSAPP ALERT NOW</a>', unsafe_allow_html=True)
+                        st.markdown(f'<a href="https://whatsapp.com{SAVED_WHATSAPP_NUMBER}&text={wa_msg}" target="_blank" class="wa-btn">📲 SEND WHATSAPP ALERT NOW</a>', unsafe_allow_html=True)
+
     else:
         st.markdown('<div class="status-safe">🛡️ PERIMETER SECURE — NO THREATS</div>', unsafe_allow_html=True)
